@@ -1,9 +1,9 @@
-# Agente por peças (curso INEMA, formato v7.3)
+# Agente por peças (curso ARCKHé AI, formato v7.3)
 
-Curso aberto e gratuito do INEMA.CLUB: um agente de IA montado peça por peça (canal, caixa, cérebro, receitas, ferramentas, memória, regras e verificador), com o Codex da assinatura como cérebro e quatro canais: terminal, chat web, Telegram e pasta.
+Curso aberto e gratuito do ARCKHé AI.CLUB: um agente de IA montado peça por peça (canal, caixa, cérebro, receitas, ferramentas, memória, regras e verificador), com o Codex da assinatura como cérebro e quatro canais: terminal, chat web, Telegram e pasta.
 
-- Curso: https://inematds.github.io/agente-por-pecas-v73/
-- Kit (repo próprio, uma tag por aula): https://github.com/inematds/agente-por-pecas-kit
+- Curso: https://linnoff88-dev.github.io/agente-por-pecas-v73/
+- Kit (repo próprio, uma tag por aula): https://github.com/linnoff88-dev/agente-por-pecas-kit
 - Formato: skill `formato-curso-v73` (mapa das peças em toda aula, seção `fluxo` com desvios, teto de texto)
 
 ## O processo, do início ao fim
@@ -18,10 +18,10 @@ Curso aberto e gratuito do INEMA.CLUB: um agente de IA montado peça por peça (
 8. ⚙️ Gerar e validar: `python3 gerar.py && python3 validar.py --links`.
 9. ⚙️ Conferir as telas: `node ~/.claude/skills/formato-curso-v73/scripts/conferir-tela.cjs .` (1366 e 390 px).
 10. 🤖 Revisor independente (Agent novo), nota em `~/projetos/wifi/scripts/revisor-nota.py`.
-11. 🧠 Publicar: commit + push (GitHub Pages, raiz da main), depois portal (skill `atualiza-portal`), tópico no INEMA.AGENTES, vídeo com avatar e Short no lives3.
+11. 🧠 Publicar: commit + push (GitHub Pages, raiz da main), depois portal (skill `atualiza-portal`), tópico no ARCKHé AI.AGENTES, vídeo com avatar e Short no lives3.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHé AI.CLUB
 
-- Ficha deste curso: https://www.inema.club/cursos/393-agente-por-pecas-monte-um-agente-que-atende-no-telegram-e-so-confere-antes-de-dizer-pronto/
-- Guia: como aprender inteligência artificial: https://www.inema.club/aprender-inteligencia-artificial/
-- Todos os cursos: https://www.inema.club/cursos/
+- Ficha deste curso: https://www.linnoff88-dev.github.io/cursos/393-agente-por-pecas-monte-um-agente-que-atende-no-telegram-e-so-confere-antes-de-dizer-pronto/
+- Guia: como aprender inteligência artificial: https://www.linnoff88-dev.github.io/aprender-inteligencia-artificial/
+- Todos os cursos: https://www.linnoff88-dev.github.io/cursos/

@@ -60,7 +60,7 @@
           "icone": "terminal",
           "col": 3,
           "lin": 1,
-          "detalhe": "Quem abre o arquivo é a ferramenta. É aqui que a regra precisa estar."
+          "detalhe": "Quem abre o arquivo é a ferramenta. é aqui que a regra precisa estar."
         },
         {
           "id": "trava",
@@ -241,7 +241,7 @@
           "titulo": "O número do seu chat",
           "sub": "aula 4",
           "texto": [
-            "Quando o bot recebeu a sua mensagem, o terminal mostrou <code>(mensagem do chat …)</code> com um número. É o seu chat."
+            "Quando o bot recebeu a sua mensagem, o terminal mostrou <code>(mensagem do chat …)</code> com um número. é o seu chat."
           ]
         },
         {

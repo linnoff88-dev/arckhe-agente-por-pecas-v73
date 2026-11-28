@@ -6,13 +6,13 @@
 #
 # Bancada = um ~/agente-por-pecas-kit novo a cada bloco (clonado de novo; o a1a é o próprio clone), apagado no fim.
 # O HOME fica o real: com outro HOME o Codex tenta renovar o login e falha ("refresh token was revoked").
-# KIT_LOCAL=<pasta> faz o `git clone https://github.com/inematds/agente-por-pecas-kit` vir dessa pasta
+# KIT_LOCAL=<pasta> faz o `git clone https://github.com/linnoff88-dev/agente-por-pecas-kit` vir dessa pasta
 # (antes do push); sem ela, clona do GitHub de verdade.
 # a4b (Telegram): grava o .env da bancada com o token do bot de teste (TELEGRAM_BOT_A73_TOKEN do ~/projetos/wifi/.env)
 # e a saída troca o token e o número do chat por <token> e <seu chat>.
 set -uo pipefail
 C=$(cd "$(dirname "$0")" && pwd)
-REPO=https://github.com/inematds/agente-por-pecas-kit
+REPO=https://github.com/linnoff88-dev/agente-por-pecas-kit
 SEM_CAPTURA="a2b-local a3a-chat a4a-telegram"          # local sem aprovação de modelo; servidor que não termina; só grava .env
 alvos=("$@"); [ ${#alvos[@]} -eq 0 ] && alvos=($(cd "$C/blocos" && ls *.sh | sed 's/\.sh$//'))
 git_env=(); [ -n "${KIT_LOCAL:-}" ] && git_env=(GIT_CONFIG_COUNT=1 "GIT_CONFIG_KEY_0=url.$KIT_LOCAL.insteadOf" "GIT_CONFIG_VALUE_0=$REPO")

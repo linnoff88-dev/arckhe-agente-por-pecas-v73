@@ -1,26 +1,26 @@
 {
   "id": "agente-por-pecas-v73",
   "lang": "pt-BR",
-  "url": "https://inematds.github.io/agente-por-pecas-v73/",
+  "url": "https://linnoff88-dev.github.io/agente-por-pecas-v73/",
   "nome": "Agente por peças",
   "sub": "Canal, caixa, cérebro e verificador",
   "volta": {
-    "t": "INEMA.CLUB · todos os cursos",
-    "href": "https://inema.club/"
+    "t": "ARCKHé AI.CLUB · todos os cursos",
+    "href": "https://linnoff88-dev.github.io/"
   },
   "lado_card": {
     "rot": "Kit do curso",
     "t": "Uma peça por arquivo",
     "texto": "O agente inteiro, com uma tag por aula (aula1 … aula8). Na main, testes que rodam sem modelo.",
     "link": "Abrir o kit no GitHub",
-    "href": "https://github.com/inematds/agente-por-pecas-kit"
+    "href": "https://github.com/linnoff88-dev/agente-por-pecas-kit"
   },
-  "rodape": "INEMA.CLUB · conteúdo aberto e gratuito · formato INEMA Learning v7.3 · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://github.com/inematds/agente-por-pecas-kit\">kit do curso</a> · <a href=\"https://inematds.github.io/agentes-do-zero-v72/\">curso anterior: Sistema de agentes do zero</a> · <a href=\"https://www.inema.club/cursos/393-agente-por-pecas-monte-um-agente-que-atende-no-telegram-e-so-confere-antes-de-dizer-pronto/\">Ficha completa deste curso no INEMA.CLUB</a> · <a href=\"https://www.inema.club/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
+  "rodape": "ARCKHé AI.CLUB · conteúdo aberto e gratuito · formato ARCKHé AI Learning v7.3 · <a href=\"https://linnoff88-dev.github.io/\">linnoff88-dev.github.io</a> · <a href=\"https://github.com/linnoff88-dev/agente-por-pecas-kit\">kit do curso</a> · <a href=\"https://linnoff88-dev.github.io/agentes-do-zero-v72/\">curso anterior: Sistema de agentes do zero</a> · <a href=\"https://www.linnoff88-dev.github.io/cursos/393-agente-por-pecas-monte-um-agente-que-atende-no-telegram-e-so-confere-antes-de-dizer-pronto/\">Ficha completa deste curso no ARCKHé AI.CLUB</a> · <a href=\"https://www.linnoff88-dev.github.io/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
   "videos": {
     "agente-por-pecas": {
       "titulo": "Agente por peças, em vídeo",
       "duracao": "2 min 30 s",
-      "mp4": "https://github.com/inematds/agente-por-pecas-v73/releases/download/video-v1.0.0/agente-por-pecas.mp4",
+      "mp4": "https://github.com/linnoff88-dev/agente-por-pecas-v73/releases/download/video-v1.0.0/agente-por-pecas.mp4",
       "poster": "assets/img/video-poster.jpg",
       "vtt": "assets/vtt/agente-por-pecas.vtt",
       "pagina": "https://www.youtube.com/watch?v=pWXLBVyJd1Y"
@@ -33,7 +33,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Ver o kit no GitHub",
-      "href": "https://github.com/inematds/agente-por-pecas-kit"
+      "href": "https://github.com/linnoff88-dev/agente-por-pecas-kit"
     },
     "capa_alt": "Agente por peças: canal, caixa, cérebro, receitas, ferramentas, memória, regras e verificador.",
     "numeros": [
@@ -212,7 +212,7 @@
         "icone": "lista",
         "col": 3,
         "lin": 1,
-        "detalhe": "O passo a passo para o pedido exato, sem cérebro. É o que se chama RPA: um robô que segue passos fixos. Rápido, igual toda vez e de graça. Arquivos em <code>receitas/</code>."
+        "detalhe": "O passo a passo para o pedido exato, sem cérebro. é o que se chama RPA: um robô que segue passos fixos. Rápido, igual toda vez e de graça. Arquivos em <code>receitas/</code>."
       },
       {
         "id": "regras",
@@ -331,7 +331,7 @@
     ]
   },
   "kit": {
-    "repo": "https://github.com/inematds/agente-por-pecas-kit",
+    "repo": "https://github.com/linnoff88-dev/agente-por-pecas-kit",
     "local": "~/projetos/agente-por-pecas-kit"
   }
 }
