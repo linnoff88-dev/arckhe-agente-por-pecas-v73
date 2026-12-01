@@ -5,7 +5,7 @@
   "nome": "Agente por peças",
   "sub": "Canal, caixa, cérebro e verificador",
   "volta": {
-    "t": "ARCKHÉ AI.CLUB · todos os cursos",
+    "t": "ARCKHÉ AI · todos os cursos",
     "href": "https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73/"
   },
   "lado_card": {
@@ -15,7 +15,7 @@
     "link": "Abrir o kit no GitHub",
     "href": "https://github.com/linnoff88-dev/agente-por-pecas-kit"
   },
-  "rodape": "ARCKHÉ AI.CLUB · conteúdo aberto e gratuito · formato ARCKHÉ AI Learning v7.3 · <a href=\"https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73/\">https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73</a> · <a href=\"https://github.com/linnoff88-dev/agente-por-pecas-kit\">kit do curso</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73/agentes-do-zero-v72/\">curso anterior: Sistema de agentes do zero</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73/cursos/393-agente-por-pecas-monte-um-agente-que-atende-no-telegram-e-so-confere-antes-de-dizer-pronto/\">Ficha completa deste curso no ARCKHÉ AI.CLUB</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ AI Learning v7.3 · <a href=\"https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73/\">https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73</a> · <a href=\"https://github.com/linnoff88-dev/agente-por-pecas-kit\">kit do curso</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73/agentes-do-zero-v72/\">curso anterior: Sistema de agentes do zero</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73/cursos/393-agente-por-pecas-monte-um-agente-que-atende-no-telegram-e-so-confere-antes-de-dizer-pronto/\">Ficha completa deste curso no ARCKHÉ AI</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
   "videos": {
     "agente-por-pecas": {
       "titulo": "Agente por peças, em vídeo",

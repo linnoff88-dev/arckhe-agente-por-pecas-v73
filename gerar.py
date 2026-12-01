@@ -547,7 +547,7 @@ def cabeca(titulo, desc, prefixo, lang, canon, curso_id, pag="", extra_css=()):
 
 
 def topo(curso, aulas, ui, prefixo, atual=""):
-    """Menu do topo no padrão dos cursos ARCKHÉ AI (v2): curso | ARCKHÉ AI.CLUB - PRO à esquerda; uma entrada por aula e Aa à direita."""
+    """Menu do topo no padrão dos cursos ARCKHÉ AI (v2): curso | ARCKHÉ AI à esquerda; uma entrada por aula e Aa à direita."""
     links = "".join(
         f'<a href="{prefixo}aulas/{a["slug"]}/index.html" class="tlink{" on" if a["slug"] == atual else ""}"'
         f'{" aria-current=\"page\"" if a["slug"] == atual else ""} title="{attr(a["titulo"])}">'
@@ -569,7 +569,7 @@ def topo(curso, aulas, ui, prefixo, atual=""):
     return (f'<a class="skip" href="#conteudo">{ui["pular"]}</a><header class="topo"><div class="esq">'
             f'<button type="button" class="menu-btn" aria-expanded="false" aria-controls="lado">{ic("menu")}<span class="sr">{ui["aulas"]}</span></button>'
             f'<a class="marca" href="{prefixo}index.html">{ic(curso["icone"])}<span>{curso["nome"]}</span></a>'
-            f'<span class="sep">|</span><a class="club" href="https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>'
+            f'<span class="sep">|</span><a class="club" href="https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73" target="_blank" rel="noopener">ARCKHÉ AI</a>'
             f'<span class="tr">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-agente-por-pecas-v73" target="_blank" rel="noopener">PRO</a></div>'
             f'<nav class="dir" aria-label="{attr(ui["aulas"])}">{links}{idiomas}{sol_lua}{aa}</nav></header>')
 
