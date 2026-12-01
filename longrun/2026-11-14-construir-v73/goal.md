@@ -4,7 +4,7 @@
 - **Tetos:** tempo 10 h · memória 8 G por processo de captura
 
 ## Resultado
-Formato novo `formato-curso-v73` (skill), kit `agente-por-pecas-kit` (repo próprio) com um núcleo e três canais (chat web, Telegram, pasta de receitas), e o curso `agente-por-pecas-v73` (8 aulas) publicado no GitHub Pages, no portal, no ARCKHé AI.AGENTES, com vídeo explicativo com avatar e Short no lives3.
+Formato novo `formato-curso-v73` (skill), kit `agente-por-pecas-kit` (repo próprio) com um núcleo e três canais (chat web, Telegram, pasta de receitas), e o curso `agente-por-pecas-v73` (8 aulas) publicado no GitHub Pages, no portal, no ARCKHÉ AI.AGENTES, com vídeo explicativo com avatar e Short no lives3.
 
 ## Pedido do Nei (citado)
 - "curso novo a partir dele, com a pasta vigiada, poderiamos criar um formato novo v73 para este modelo"
